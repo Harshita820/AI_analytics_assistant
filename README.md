@@ -10,6 +10,20 @@ The AI Analytics Assistant bridges the gap between business users and databases 
 
 The application connects to a MySQL database containing over **524,000 retail sales records**. It uses Google's Gemini API to generate SQL queries, retrieve relevant data, and explain the results in a business-friendly format.
 
+## Application Screenshots
+
+### Application Homepage
+![Application Homepage](screenshots/Screenshot 2026-11-28 153238.png)
+
+### Query Results
+![Query Results](screenshots/Screenshot 2026-11-28 153442.png)
+![Query Results](screenshots/Screenshot 2026-11-28 153504.png)
+
+### Data Visualization and AI Insights
+![Visualization and AI Insights](screenshots/Screenshot 2026-11-28 153559.png)
+![Visualization and AI Insights](screenshots/Screenshot 2026-11-28 153733.png)
+![Visualization and AI Insights](screenshots/Screenshot 2026-11-28 153753.png)
+
 ## Key Features
 
 - **Natural Language to SQL:** Converts user questions into executable SQL queries using Gemini AI.

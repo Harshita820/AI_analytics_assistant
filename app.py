@@ -347,7 +347,8 @@ if st.button("Generate Insights"):
                 label = "Download results as CSV",
                 data = csv,
                 file_name = "query_results.csv",
-                mime = "text/csv")
+                mime = "text/csv",
+                on_click = "ignore")
 
             #Data Visualization
             st.subheader("Data Visualization")

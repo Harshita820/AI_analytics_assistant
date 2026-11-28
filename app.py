@@ -5,8 +5,17 @@ import plotly.express as px
 import os
 import re
 from google import genai
+from dotenv import load_dotenv
 
-client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
+load_dotenv()
+
+def get_config(key):
+    try:
+        return st.secrets[key]
+    except(KeyError, FileNotFoundError):
+        return os.getenv(key)        
+
+client = genai.Client(api_key=get_config("GEMINI_API_KEY"))
 
 schema_description = """
     MySQL table: retail_sales
@@ -91,14 +100,15 @@ def explain_results(question, results_df):
     return response.text
 
 def get_db_connection():
-
-    connection = mysql.connector.connect(
-    host = os.getenv("MYSQL_HOST","localhost"),
-    user = os.getenv("MYSQL_USER"),
-    password = os.getenv("MYSQL_PASSWORD"),
-    database = "ai_analytics")
-
-    return connection
+    
+    return mysql.connector.connect(
+        host = get_config("MYSQL_HOST"),
+        port = int(get_config("MYSQL_PORT") or 3306),
+        user = get_config("MYSQL_USER"),
+        password = get_config("MYSQL_PASSWORD"),
+        database = get_config("MYSQL_DATABASE"),
+        connection_timeout = 30
+    )
 
 def validate_sql(sql):
 

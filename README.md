@@ -13,16 +13,16 @@ The application connects to a MySQL database containing over **524,000 retail sa
 ## Application Screenshots
 
 ### Application Homepage
-![Application Homepage](screenshots/Screenshot 2026-11-28 153238.png)
+![Application Homepage](screenshots/Screenshot%202026-11-28%20153238.png)
 
 ### Query Results
-![Query Results](screenshots/Screenshot 2026-11-28 153442.png)
-![Query Results](screenshots/Screenshot 2026-11-28 153504.png)
+![Query Results](screenshots/Screenshot%202026-11-28%20153442.png)
+![Query Results](screenshots/Screenshot%202026-11-28%20153504.png)
 
 ### Data Visualization and AI Insights
-![Visualization and AI Insights](screenshots/Screenshot 2026-11-28 153559.png)
-![Visualization and AI Insights](screenshots/Screenshot 2026-11-28 153733.png)
-![Visualization and AI Insights](screenshots/Screenshot 2026-11-28 153753.png)
+![Visualization and AI Insights](screenshots/Screenshot%202026-11-28%20153559.png)
+![Visualization and AI Insights](screenshots/Screenshot%202026-11-28%20153733.png)
+![Visualization and AI Insights](screenshots/Screenshot%202026-11-28%20153753.png)
 
 ## Key Features
 

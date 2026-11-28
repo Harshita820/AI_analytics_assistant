@@ -137,6 +137,6 @@ The MySQL database is hosted on Railway. Application credentials are configured 
 
 Developed as a personal project to explore the integration of Generative AI, SQL, and data analytics.
 
-**GitHub:** [Your GitHub Profile](https://github.com/YOUR_USERNAME)
+**GitHub:** [My GitHub Profile](https://github.com/Harshita820)
 
 **Live Application:** [AI Analytics Assistant](https://ai-analytics-assistant.streamlit.app/)
